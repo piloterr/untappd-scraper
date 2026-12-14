@@ -11,7 +11,7 @@ The **Piloterr Untappd Scraper API** lets you extract public data from Untappd a
 - **Untappd Beer API** — Read one Untappd beer, including ABV, IBU, and brewery.
 - **Untappd Search API** — Search Untappd beers by keyword.
 
-Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
+Use it for brand monitoring, social listening, influencer research, ad intelligence or content analytics on public data.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
@@ -336,11 +336,11 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 
 ## Practical use cases
 
-- **Price monitoring** — Track prices, promotions and availability over time to react to competitors.
-- **Assortment & catalog tracking** — Follow new products, delisted items and category changes.
-- **Competitor analysis** — Benchmark ranges, brands and positioning across retailers.
-- **Product research** — Spot best-sellers and trends from search results.
-- **Catalog enrichment** — Pull titles, images and attributes into your PIM or marketplace listings.
+- **Brand monitoring** — Follow public mentions and engagement around your brand.
+- **Social listening** — Analyse public conversations and trends.
+- **Influencer research** — Qualify public creator profiles and audience metrics.
+- **Ad intelligence** — Study competitors' public ads and creatives.
+- **Content analytics** — Benchmark formats and engagement over time.
 
 ## Why Piloterr?
 
@@ -390,12 +390,12 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
-- [Jobs Scraper API](https://github.com/piloterr/jobs-scraper)
-- [About You Scraper API](https://github.com/piloterr/aboutyou-scraper)
-- [Action Scraper API](https://github.com/piloterr/action-scraper)
-- [Adidas Scraper API](https://github.com/piloterr/adidas-scraper)
-- [Aeromotors Scraper API](https://github.com/piloterr/aeromotors-scraper)
-- [Aldi Scraper API](https://github.com/piloterr/aldi-scraper)
+- [Goodreads Scraper API](https://github.com/piloterr/goodreads-scraper)
+- [Instagram Scraper API](https://github.com/piloterr/instagram-scraper)
+- [Kick Scraper API](https://github.com/piloterr/kick-scraper)
+- [Patreon Scraper API](https://github.com/piloterr/patreon-scraper)
+- [Pinterest Scraper API](https://github.com/piloterr/pinterest-scraper)
+- [Rate My Professors Scraper API](https://github.com/piloterr/ratemyprofessors-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
