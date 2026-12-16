@@ -15,8 +15,8 @@ Use it for brand monitoring, social listening, influencer research, ad intellige
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Untappd Beer API](#untappd-beer-api) | `/v2/untappd/beer` | 2 | Read one Untappd beer, including ABV, IBU, and brewery. |
-| [Untappd Search API](#untappd-search-api) | `/v2/untappd/search` | 2 | Search Untappd beers by keyword. Cards include brewery, ABV, and IBU. next is null when Untappd does not expose a next page. |
+| [Untappd Beer API](#untappd-beer-api) | `/v2/untappd/beer` | 200 | Read one Untappd beer, including ABV, IBU, and brewery. |
+| [Untappd Search API](#untappd-search-api) | `/v2/untappd/search` | 200 | Search Untappd beers by keyword. Cards include brewery, ABV, and IBU. next is null when Untappd does not expose a next page. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Untappd beer, including ABV, IBU, and brewery.
 
-`GET | POST https://api.piloterr.com/v2/untappd/beer` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/untappd/beer` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -182,7 +182,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Untappd beers by keyword. Cards include brewery, ABV, and IBU. next is null when Untappd does not expose a next page.
 
-`GET | POST https://api.piloterr.com/v2/untappd/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/untappd/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -362,7 +362,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/untappd/beer` **2**, `/v2/untappd/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/untappd/beer` **200**, `/v2/untappd/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Untappd API return?
 
